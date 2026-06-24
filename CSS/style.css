@@ -1,0 +1,107 @@
+html {
+    scroll-behavior: smooth;
+}
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+    margin: 0 auto;
+    background-color: gray;
+    width: 90%;
+    max-width: 960px;
+}
+
+.header {
+    background-color: green;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.nav {
+    background-color: rgb(18, 56, 32);
+    text-align: center;
+}
+
+.nav a {
+    display: inline-block;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    text-decoration: none;
+}
+
+.nav a:hover {
+    background-color: brown;
+}
+
+.main {
+    background-color: orange;
+    display: flex;
+    padding: 20px;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: aliceblue;
+    border: 1px solid white;
+    padding: 16px;
+    border-radius: 8px;
+    flex-grow: 1;
+    flex-basis: 300px;
+    box-shadow: 0 2px 5px black;
+}
+
+.card h1 {
+    text-align: center;
+}
+
+.card h3 {
+    text-align: center;
+}
+
+.card p {
+    text-align: center;
+}
+
+.footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 16px;
+    margin-top: 20px;
+}
+
+.foto-profil {
+    text-align: center;
+}
+
+.foto-profil img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid greenyellow;
+    margin-bottom: 10px;
+}
+
+.card iframe {
+    box-sizing: border-box;
+    width: 350px;
+    height: 350px;
+    margin-left: 40px;
+    
+}
+
+.Tanggal-lahir img {
+    object-fit: cover;
+    box-sizing: border-box;
+    height: 100px;
+    width: 100px;
+    margin-left: 150px;
+}
